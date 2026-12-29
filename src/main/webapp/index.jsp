@@ -124,7 +124,8 @@ const catalogSearch=document.getElementById('catalogSearch');
 const sortSelect=document.getElementById('sortSelect');
 const cartCount=document.getElementById('cartCount');
 const toast=document.getElementById('toast');
-const themeToggle=document.getElementById('themeToggle');\nconst themeMeta=document.querySelector('meta[name="theme-color"]');
+const themeToggle=document.getElementById('themeToggle');
+const themeMeta=document.querySelector('meta[name="theme-color"]');
 let cart=0,active='All',toastTimer;
 const savedTheme=localStorage.getItem('forme-theme');
 function setTheme(theme){document.body.dataset.theme=theme;const dark=theme==='dark';themeToggle.querySelector('.theme-icon').textContent=dark?'☀':'☾';themeToggle.querySelector('.theme-label').textContent=dark?'Light mode':'Dark mode';themeToggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');themeMeta.setAttribute('content',dark?'#111611':'#f6f7f3');}
