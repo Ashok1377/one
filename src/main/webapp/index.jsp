@@ -46,7 +46,30 @@ body[data-theme="dark"] .footer-links a,body[data-theme="dark"] .footer-top p{co
 body[data-theme="dark"] .footer-bottom{color:#b1b9ad}
 body[data-theme="dark"] .toast{background:#e2e9dc;color:#1c241d}
 @media(prefers-reduced-motion:reduce){.product,.filter,.round,.add,.primary{transition:none!important}}
-\n@media(max-width:900px){.links{gap:15px}.search{width:145px}.products{grid-template-columns:repeat(2,1fr)}.product-photo{height:clamp(220px,38vw,330px)}.hero-panel{min-height:450px}.hero-image{min-height:450px}.hero-copy{padding:38px}.story{margin:75px 0 65px}}
+\n/* Premium UI refresh */
+:root{--ink:#20251f;--paper:#f6f7f3;--line:#e1e5dd;--accent:#526b50;--accent-dark:#40583e;--shadow:0 16px 45px rgba(30,42,29,.09)}
+body{background:var(--paper);transition:background .25s,color .25s}
+header{background:#f6f7f3ed;border-bottom:1px solid var(--line)}
+.theme-toggle{height:42px;border:1px solid var(--line);border-radius:24px;padding:0 15px;background:#fff;color:#20251f;display:flex;align-items:center;gap:9px;font-size:11px;font-weight:700;white-space:nowrap}.theme-toggle:hover{border-color:var(--accent);color:var(--accent-dark)}
+.hero-panel{background:#e2e9df;box-shadow:var(--shadow);border-radius:26px}.hero-copy{padding:clamp(38px,7vw,100px)}.hero h1{letter-spacing:-.075em}.hero-image{filter:saturate(.82)}
+.intro{align-items:end;margin-bottom:22px}.intro h2{font-size:clamp(30px,3.6vw,45px);letter-spacing:-.06em}
+.catalog-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 16px}.catalog-search{height:48px;max-width:560px;flex:1;display:flex;align-items:center;gap:11px;padding:0 15px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#7d857a}.catalog-search>span{font-size:22px}.catalog-search input{border:0;outline:0;background:transparent;color:#20251f;width:100%;font-size:12px}.catalog-search kbd{font-size:9px;border:1px solid #e5e8e1;border-radius:5px;padding:3px 6px;white-space:nowrap}
+.sort-wrap{height:48px;display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:12px;padding:0 12px;background:#fff;color:#777d73;font-size:10px;white-space:nowrap}.sort-wrap select{border:0;outline:0;background:transparent;color:#20251f;font-size:11px;font-weight:700}
+.filters{gap:8px;margin:0 0 22px}.filter{padding:10px 17px;border-radius:9px;background:transparent;border-color:var(--line);font-size:11px}.filter.active,.filter:hover{background:#263326;color:#fff;border-color:#263326}
+.products{gap:24px 18px}.product{background:#fff;border:1px solid var(--line);border-radius:16px;padding:9px 9px 14px;overflow:hidden;transition:transform .22s,box-shadow .22s}.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.product-photo{height:290px;border-radius:11px}.product-meta{padding:14px 5px 0}.product-name{font-size:13px}.price{font-size:13px}.add{margin:13px 5px 0;width:calc(100% - 10px);height:39px;border-radius:9px;background:#f3f5f0;border-color:#e4e8e0;color:#354333;font-size:10px}.add:hover{background:#263326;color:#fff}.wish{box-shadow:0 4px 15px #00000012}.story{box-shadow:var(--shadow)}
+body[data-theme="dark"]{--ink:#edf1e9;--paper:#111611;--line:#303a31;--accent:#c2d3b9;--accent-dark:#c2d3b9;--shadow:0 18px 48px rgba(0,0,0,.3);background:var(--paper);color:var(--ink);color-scheme:dark}
+body[data-theme="dark"] header{background:#111611ed;border-color:#303a31}body[data-theme="dark"] .announcement{background:#080d09}
+body[data-theme="dark"] .theme-toggle,body[data-theme="dark"] .bag{background:#202a21;color:#edf1e9;border-color:#3a473b}
+body[data-theme="dark"] .hero-panel{background:#263327}body[data-theme="dark"] .hero-copy p,body[data-theme="dark"] .story-copy p{color:#d0d9cd}body[data-theme="dark"] .hero h1 em{color:#c2d3b9}body[data-theme="dark"] .hero-image{filter:brightness(.72) saturate(.7)}body[data-theme="dark"] .hero-note{background:#182019;color:#edf1e9}
+body[data-theme="dark"] .catalog-search,body[data-theme="dark"] .sort-wrap{background:#1b231c;border-color:#303a31;color:#aab5a7}body[data-theme="dark"] .catalog-search input,body[data-theme="dark"] .sort-wrap select{color:#edf1e9}
+body[data-theme="dark"] .catalog-search kbd{border-color:#455146;color:#b8c3b4}body[data-theme="dark"] .filter{color:#c6d0c2;border-color:#354136}body[data-theme="dark"] .filter.active,body[data-theme="dark"] .filter:hover{background:#c2d3b9;color:#152016;border-color:#c2d3b9}
+body[data-theme="dark"] .product{background:#1b231c;border-color:#303a31}body[data-theme="dark"] .product-photo{background:#242e25}body[data-theme="dark"] .tag,body[data-theme="dark"] .wish{background:#182019;color:#edf1e9}body[data-theme="dark"] .wish.on{color:#f39b91}
+body[data-theme="dark"] .add{background:#29352b;border-color:#3c4a3d;color:#e8eee4}body[data-theme="dark"] .add:hover{background:#c2d3b9;color:#152016}body[data-theme="dark"] .story{background:#202a21}body[data-theme="dark"] .benefit-icon{background:#2a382b;color:#c2d3b9}
+body[data-theme="dark"] .footer-links a,body[data-theme="dark"] .footer-top p{color:#c3cdc0}body[data-theme="dark"] .footer-bottom{color:#aeb9ab}body[data-theme="dark"] .toast{background:#dce8d5;color:#152016}
+.product[hidden]{display:none!important}
+@media(max-width:700px){.catalog-tools{align-items:stretch;flex-direction:column}.catalog-search{max-width:none;width:100%}.sort-wrap{justify-content:space-between}.theme-toggle{padding:0 11px}.theme-label{font-size:10px}}
+
+@media(max-width:900px){.links{gap:15px}.search{width:145px}.products{grid-template-columns:repeat(2,1fr)}.product-photo{height:clamp(220px,38vw,330px)}.hero-panel{min-height:450px}.hero-image{min-height:450px}.hero-copy{padding:38px}.story{margin:75px 0 65px}}
 @media(max-width:620px){.wrap{width:min(100% - 32px,var(--max))}.announcement{font-size:8px}.nav{height:64px}.links{display:none}.search{width:40px;padding:0;justify-content:center;border-radius:50%}.search input{display:none}.nav-actions{gap:7px}.hero{padding:18px 0 48px}.hero-panel{display:flex;flex-direction:column;min-height:0}.hero-copy{padding:38px 26px 30px}.hero-copy p{font-size:12px}.hero-image{min-height:270px;background-position:center 42%}.hero-note{right:13px;bottom:13px}.intro{display:block}.intro p{margin-top:10px}.products{gap:18px 11px}.product-photo{height:clamp(190px,55vw,280px);border-radius:13px}.product-meta{display:block}.price{display:block;margin-top:5px}.story{grid-template-columns:1fr;margin:65px 0 55px}.story-image{min-height:240px}.story-copy{padding:32px 25px}.benefits{grid-template-columns:1fr;gap:17px;margin-bottom:55px}.footer-top{display:block}.footer-links{gap:40px;margin-top:28px}.footer-bottom{display:block;line-height:2}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
@@ -58,7 +81,7 @@ body[data-theme="dark"] .toast{background:#e2e9dc;color:#1c241d}
 <nav class="links" aria-label="Main navigation"><a href="#shop">Shop all</a><a href="#shop" data-jump="New">New arrivals</a><a href="#story">Our approach</a></nav>
 <div class="nav-actions">
 <label class="search" aria-label="Search products"><span>⌕</span><input id="searchInput" type="search" placeholder="Find something..." autocomplete="off"></label>
-<button class="round" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch theme">☾</button>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon">☾</span><span class="theme-label">Dark mode</span></button>
 <button class="round" id="cartButton" aria-label="Shopping bag">♧<span class="cart-count" id="cartCount">0</span></button>
 </div>
 </div></header>
@@ -71,6 +94,7 @@ body[data-theme="dark"] .toast{background:#e2e9dc;color:#1c241d}
 </div></section>
 <section class="wrap" id="shop">
 <div class="intro"><div><div class="eyebrow">A considered collection</div><h2>Find your everyday favourite.</h2></div><p>Useful by nature. Beautiful by design. Explore the pieces we keep coming back to.</p></div>
+<div class="catalog-tools"><label class="catalog-search"><span>⌕</span><input id="catalogSearch" type="search" placeholder="Search products and categories..." autocomplete="off"><kbd>Ctrl K</kbd></label><label class="sort-wrap">Sort by <select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="name">Name: A to Z</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label></div>
 <div class="filters" role="group" aria-label="Filter products">
 <button class="filter active" data-category="All">All pieces</button><button class="filter" data-category="Accessories">Accessories</button><button class="filter" data-category="Home">Home</button><button class="filter" data-category="Wear">Wear</button><button class="filter" data-category="New">New in</button>
 </div>
@@ -96,17 +120,23 @@ const grid=document.getElementById('productGrid');
 const cards=Array.from(grid.querySelectorAll('.product'));
 const filters=Array.from(document.querySelectorAll('.filter'));
 const search=document.getElementById('searchInput');
+const catalogSearch=document.getElementById('catalogSearch');
+const sortSelect=document.getElementById('sortSelect');
 const cartCount=document.getElementById('cartCount');
-const toast=document.getElementById('toast');\nconst themeToggle=document.getElementById('themeToggle');\nconst themeMeta=document.querySelector('meta[name="theme-color"]');
+const toast=document.getElementById('toast');
+const themeToggle=document.getElementById('themeToggle');\nconst themeMeta=document.querySelector('meta[name="theme-color"]');
 let cart=0,active='All',toastTimer;
 const savedTheme=localStorage.getItem('forme-theme');
-function setTheme(theme){document.body.dataset.theme=theme;const dark=theme==='dark';themeToggle.textContent=dark?'☀':'☾';themeToggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');themeToggle.title=dark?'Switch to light mode':'Switch to dark mode';themeMeta.setAttribute('content',dark?'#171b18':'#f5f4f0');}
+function setTheme(theme){document.body.dataset.theme=theme;const dark=theme==='dark';themeToggle.querySelector('.theme-icon').textContent=dark?'☀':'☾';themeToggle.querySelector('.theme-label').textContent=dark?'Light mode':'Dark mode';themeToggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');themeMeta.setAttribute('content',dark?'#111611':'#f6f7f3');}
 setTheme(savedTheme==='dark'?'dark':'light');
 themeToggle.addEventListener('click',function(){const next=document.body.dataset.theme==='dark'?'light':'dark';setTheme(next);localStorage.setItem('forme-theme',next);notify(next==='dark'?'Dark mode enabled':'Light mode enabled')});
 function notify(message){toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show')},1900)}
-function render(){const term=search.value.trim().toLowerCase();let shown=0;cards.forEach(function(card){const category=card.dataset.category.split(' ');const matchesCategory=active==='All'||category.includes(active);const matchesSearch=card.dataset.name.toLowerCase().includes(term)||card.textContent.toLowerCase().includes(term);card.hidden=!(matchesCategory&&matchesSearch);if(!card.hidden)shown++});let empty=grid.querySelector('.empty');if(!shown&&!empty){empty=document.createElement('div');empty.className='empty';empty.textContent='No pieces found. Try another search.';grid.appendChild(empty)}else if(shown&&empty){empty.remove()}}
+function render(){const term=(catalogSearch.value||search.value).trim().toLowerCase();let shown=0;cards.forEach(function(card){const category=card.dataset.category.split(' ');const matchesCategory=active==='All'||category.includes(active);const matchesSearch=card.dataset.name.toLowerCase().includes(term)||card.textContent.toLowerCase().includes(term);card.hidden=!(matchesCategory&&matchesSearch);if(!card.hidden)shown++});const mode=sortSelect.value;if(mode!=='featured'){cards.slice().sort(function(a,b){if(mode==='name')return a.dataset.name.localeCompare(b.dataset.name);const pa=Number(a.querySelector('.price').textContent.replace(/[^0-9]/g,''));const pb=Number(b.querySelector('.price').textContent.replace(/[^0-9]/g,''));return mode==='price-low'?pa-pb:pb-pa}).forEach(function(card){grid.appendChild(card)})}let empty=grid.querySelector('.empty');if(!shown&&!empty){empty=document.createElement('div');empty.className='empty';empty.textContent='No products match your search. Try another keyword or category.';grid.appendChild(empty)}else if(shown&&empty){empty.remove()}}
 filters.forEach(function(button){button.addEventListener('click',function(){active=button.dataset.category;filters.forEach(function(item){item.classList.toggle('active',item===button)});render()})});
-search.addEventListener('input',render);
+search.addEventListener('input',function(){catalogSearch.value=search.value;render()});
+catalogSearch.addEventListener('input',function(){search.value=catalogSearch.value;render()});
+sortSelect.addEventListener('change',render);
+document.addEventListener('keydown',function(event){if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='k'){event.preventDefault();catalogSearch.focus()}if(event.key==='Escape'&&document.activeElement===catalogSearch){catalogSearch.value='';search.value='';render();catalogSearch.blur()}});
 cards.forEach(function(card){card.querySelector('.add').addEventListener('click',function(){cart++;cartCount.textContent=cart;notify(card.dataset.name+' added to your bag')});card.querySelector('.wish').addEventListener('click',function(){const selected=this.classList.toggle('on');this.textContent=selected?'♥':'♡';notify(selected?'Added to wishlist':'Removed from wishlist')})});
 document.querySelectorAll('[data-jump="New"]').forEach(function(link){link.addEventListener('click',function(){active='New';filters.forEach(function(item){item.classList.toggle('active',item.dataset.category==='New')});render()})});
 document.getElementById('cartButton').addEventListener('click',function(){notify(cart?cart+' item(s) in your bag':'Your bag is currently empty')});
