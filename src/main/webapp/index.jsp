@@ -119,10 +119,19 @@ body[data-theme="dark"] .search svg,body[data-theme="dark"] .bag svg{stroke:#edf
 @media(max-width:900px){.search{width:175px}.nav{gap:15px}}
 @media(max-width:620px){.search{width:40px}.search svg{width:18px;height:18px}.theme-toggle{min-width:0}.hero-copy{padding:34px 25px}.hero-copy h1{font-size:clamp(42px,12vw,62px)}.service-card{min-height:0}}
 
+/* High-impact first-order promotion */
+.announcement{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px 15px;padding:18px 20px;background:linear-gradient(105deg,#ff5b35 0%,#ff326d 52%,#a92fff 100%);color:#fff;text-align:center;letter-spacing:.04em;text-transform:none;box-shadow:0 8px 24px rgba(211,54,91,.22)}
+.announcement .offer-kicker{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.96}
+.announcement strong{font:800 clamp(30px,5vw,52px)/.98 Manrope,sans-serif;letter-spacing:-.065em;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.08)}
+.announcement .offer-detail{font:800 clamp(12px,1.7vw,17px)/1.2 Manrope,sans-serif;letter-spacing:.13em;color:#fff}
+.announcement .offer-note{flex-basis:100%;font-size:11px;font-weight:600;color:#fff;opacity:.96}
+body[data-theme="dark"] .announcement{background:linear-gradient(105deg,#ff613b 0%,#f43b79 52%,#9d45ff 100%);color:#fff}
+@media(max-width:620px){.announcement{gap:5px 9px;padding:15px 12px}.announcement .offer-kicker{flex-basis:100%;font-size:9px}.announcement strong{font-size:39px}.announcement .offer-detail{font-size:12px}.announcement .offer-note{font-size:10px}}
+
 </style>
 </head>
 <body>
-<div class="announcement"><strong>FIRST ORDER OFFER: GET 70% OFF</strong> <span>On your first order · Free shipping over ₹1,999</span></div>
+<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A special welcome offer</span><strong>70% OFF</strong><span class="offer-detail">ON YOUR FIRST ORDER</span><span class="offer-note">Explore the collection and discover your new favourites.</span></div>
 <header><div class="wrap nav">
 <a class="logo" href="#">FORM<span>E.</span></a>
 <nav class="links" aria-label="Main navigation"><a href="#shop">Shop all</a><a href="#shop" data-jump="New">New arrivals</a><a href="#services">Services</a><a href="#story">Our approach</a></nav>
