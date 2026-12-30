@@ -67,18 +67,38 @@ body[data-theme="dark"] .product{background:#1b231c;border-color:#303a31}body[da
 body[data-theme="dark"] .add{background:#29352b;border-color:#3c4a3d;color:#e8eee4}body[data-theme="dark"] .add:hover{background:#c2d3b9;color:#152016}body[data-theme="dark"] .story{background:#202a21}body[data-theme="dark"] .benefit-icon{background:#2a382b;color:#c2d3b9}
 body[data-theme="dark"] .footer-links a,body[data-theme="dark"] .footer-top p{color:#c3cdc0}body[data-theme="dark"] .footer-bottom{color:#aeb9ab}body[data-theme="dark"] .toast{background:#dce8d5;color:#152016}
 .product[hidden]{display:none!important}
+.services{margin:0 auto 76px;padding:34px 0 0;border-top:1px solid var(--line)}
+.services-heading{max-width:570px;margin-bottom:25px}
+.services-heading h2{font:600 clamp(28px,3.4vw,42px)/1.1 Manrope,sans-serif;letter-spacing:-.055em;margin:9px 0}
+.services-heading p{font-size:12px;color:var(--muted);margin:0}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;min-height:190px}
+.service-icon{width:42px;height:42px;border-radius:12px;background:#edf1e9;color:#40583e;display:grid;place-items:center;font-size:20px;font-weight:700}
+.service-card h3{font:700 14px Manrope,sans-serif;margin:18px 0 7px}
+.service-card p{font-size:11px;line-height:1.7;color:#6f786d;margin:0}
+body[data-theme="dark"] .service-card{background:#1b231c;border-color:#303a31}
+body[data-theme="dark"] .service-icon{background:#2a382b;color:#d3e2ca}
+body[data-theme="dark"] .service-card p{color:#c3cdc0}
+body[data-theme="dark"] .primary{background:#c2d3b9;color:#152016;border:1px solid #c2d3b9}
+body[data-theme="dark"] .primary:hover{background:#edf3e8;color:#152016;border-color:#edf3e8}
+body[data-theme="dark"] .round:hover{background:#c2d3b9;color:#152016;border-color:#c2d3b9}
+body[data-theme="dark"] .theme-toggle{background:#202a21;color:#edf1e9;border-color:#536253}
+body[data-theme="dark"] .theme-toggle:hover{background:#c2d3b9;color:#152016;border-color:#c2d3b9}
+body[data-theme="dark"] .cart-count{background:#c2d3b9;color:#152016}
+body[data-theme="dark"] .announcement{color:#edf1e9}
+body[data-theme="dark"] .announcement span{color:#d0e0c7}
 @media(max-width:700px){.catalog-tools{align-items:stretch;flex-direction:column}.catalog-search{max-width:none;width:100%}.sort-wrap{justify-content:space-between}.theme-toggle{padding:0 11px}.theme-label{font-size:10px}}
 
 @media(max-width:900px){.links{gap:15px}.search{width:145px}.products{grid-template-columns:repeat(2,1fr)}.product-photo{height:clamp(220px,38vw,330px)}.hero-panel{min-height:450px}.hero-image{min-height:450px}.hero-copy{padding:38px}.story{margin:75px 0 65px}}
-@media(max-width:620px){.wrap{width:min(100% - 32px,var(--max))}.announcement{font-size:8px}.nav{height:64px}.links{display:none}.search{width:40px;padding:0;justify-content:center;border-radius:50%}.search input{display:none}.nav-actions{gap:7px}.hero{padding:18px 0 48px}.hero-panel{display:flex;flex-direction:column;min-height:0}.hero-copy{padding:38px 26px 30px}.hero-copy p{font-size:12px}.hero-image{min-height:270px;background-position:center 42%}.hero-note{right:13px;bottom:13px}.intro{display:block}.intro p{margin-top:10px}.products{gap:18px 11px}.product-photo{height:clamp(190px,55vw,280px);border-radius:13px}.product-meta{display:block}.price{display:block;margin-top:5px}.story{grid-template-columns:1fr;margin:65px 0 55px}.story-image{min-height:240px}.story-copy{padding:32px 25px}.benefits{grid-template-columns:1fr;gap:17px;margin-bottom:55px}.footer-top{display:block}.footer-links{gap:40px;margin-top:28px}.footer-bottom{display:block;line-height:2}}
+@media(max-width:620px){.service-grid{grid-template-columns:1fr}.services{margin-bottom:55px}.wrap{width:min(100% - 32px,var(--max))}.announcement{font-size:8px}.nav{height:64px}.links{display:none}.search{width:40px;padding:0;justify-content:center;border-radius:50%}.search input{display:none}.nav-actions{gap:7px}.hero{padding:18px 0 48px}.hero-panel{display:flex;flex-direction:column;min-height:0}.hero-copy{padding:38px 26px 30px}.hero-copy p{font-size:12px}.hero-image{min-height:270px;background-position:center 42%}.hero-note{right:13px;bottom:13px}.intro{display:block}.intro p{margin-top:10px}.products{gap:18px 11px}.product-photo{height:clamp(190px,55vw,280px);border-radius:13px}.product-meta{display:block}.price{display:block;margin-top:5px}.story{grid-template-columns:1fr;margin:65px 0 55px}.story-image{min-height:240px}.story-copy{padding:32px 25px}.benefits{grid-template-columns:1fr;gap:17px;margin-bottom:55px}.footer-top{display:block}.footer-links{gap:40px;margin-top:28px}.footer-bottom{display:block;line-height:2}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="announcement">A little less ordinary. <span>Free shipping on orders over ₹1,999</span></div>
+<div class="announcement"><strong>FIRST ORDER OFFER: GET 70% OFF</strong> <span>On your first order · Free shipping over ₹1,999</span></div>
 <header><div class="wrap nav">
 <a class="logo" href="#">FORM<span>E.</span></a>
-<nav class="links" aria-label="Main navigation"><a href="#shop">Shop all</a><a href="#shop" data-jump="New">New arrivals</a><a href="#story">Our approach</a></nav>
+<nav class="links" aria-label="Main navigation"><a href="#shop">Shop all</a><a href="#shop" data-jump="New">New arrivals</a><a href="#services">Services</a><a href="#story">Our approach</a></nav>
 <div class="nav-actions">
 <label class="search" aria-label="Search products"><span>⌕</span><input id="searchInput" type="search" placeholder="Find something..." autocomplete="off"></label>
 <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon">☾</span><span class="theme-label">Dark mode</span></button>
@@ -106,6 +126,14 @@ body[data-theme="dark"] .footer-links a,body[data-theme="dark"] .footer-top p{co
 </div>
 </section>
 <section class="wrap" id="story"><div class="story"><div class="story-image" role="img" aria-label="Calm, thoughtfully arranged lifestyle store"></div><div class="story-copy"><div class="eyebrow">Less, but better</div><h2>Choose well.<br>Keep it longer.</h2><p>We believe the best things earn their place in your everyday. Our collection is built around thoughtful details, useful design and pieces that feel right at home.</p><a class="primary" href="#shop">MEET YOUR NEW FAVOURITE ↗</a></div></div></section>
+<section class="wrap services" id="services">
+<div class="services-heading"><div class="eyebrow">Here to make it easy</div><h2>Good service, built in.</h2><p>Helpful support at every step, from choosing your favourites to receiving your order.</p></div>
+<div class="service-grid">
+<article class="service-card"><div class="service-icon">₹</div><h3>Payment support</h3><p>Need help with UPI, cards or net-banking payments? Our team is here to help.</p></article>
+<article class="service-card"><div class="service-icon">↗</div><h3>Delivery updates</h3><p>Get help with order progress, shipping questions and delivery information.</p></article>
+<article class="service-card"><div class="service-icon">↺</div><h3>Easy returns</h3><p>Clear guidance and friendly support if something is not quite right.</p></article>
+</div>
+</section>
 <section class="wrap benefits">
 <div class="benefit"><div class="benefit-icon">↗</div><div><strong>Thoughtful selection</strong><small>Pieces picked with purpose.</small></div></div>
 <div class="benefit"><div class="benefit-icon">◇</div><div><strong>Quality in the details</strong><small>Made for everyday use.</small></div></div>
