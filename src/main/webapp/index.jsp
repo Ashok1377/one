@@ -1,7 +1,9 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4f0">
 <title>FORME — Everyday, considered.</title>
@@ -92,6 +94,31 @@ body[data-theme="dark"] .announcement span{color:#d0e0c7}
 @media(max-width:900px){.links{gap:15px}.search{width:145px}.products{grid-template-columns:repeat(2,1fr)}.product-photo{height:clamp(220px,38vw,330px)}.hero-panel{min-height:450px}.hero-image{min-height:450px}.hero-copy{padding:38px}.story{margin:75px 0 65px}}
 @media(max-width:620px){.service-grid{grid-template-columns:1fr}.services{margin-bottom:55px}.wrap{width:min(100% - 32px,var(--max))}.announcement{font-size:8px}.nav{height:64px}.links{display:none}.search{width:40px;padding:0;justify-content:center;border-radius:50%}.search input{display:none}.nav-actions{gap:7px}.hero{padding:18px 0 48px}.hero-panel{display:flex;flex-direction:column;min-height:0}.hero-copy{padding:38px 26px 30px}.hero-copy p{font-size:12px}.hero-image{min-height:270px;background-position:center 42%}.hero-note{right:13px;bottom:13px}.intro{display:block}.intro p{margin-top:10px}.products{gap:18px 11px}.product-photo{height:clamp(190px,55vw,280px);border-radius:13px}.product-meta{display:block}.price{display:block;margin-top:5px}.story{grid-template-columns:1fr;margin:65px 0 55px}.story-image{min-height:240px}.story-copy{padding:32px 25px}.benefits{grid-template-columns:1fr;gap:17px;margin-bottom:55px}.footer-top{display:block}.footer-links{gap:40px;margin-top:28px}.footer-bottom{display:block;line-height:2}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Final visual polish and accessible icon treatment */
+.search svg,.bag svg{width:17px;height:17px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.search{width:210px}
+.theme-toggle{min-width:126px;justify-content:center}
+.hero-panel{box-shadow:0 22px 60px rgba(34,48,34,.12)}
+.hero-copy{padding-left:clamp(38px,7.2vw,104px)}
+.hero-copy .eyebrow{letter-spacing:.2em}
+.hero-copy p{line-height:1.8}
+.primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-shadow:0 8px 20px rgba(25,35,25,.12)}
+.intro{margin-bottom:8px}
+.product{box-shadow:0 7px 24px rgba(25,35,25,.035)}
+.product-photo img{display:block}
+.product-name{line-height:1.45}
+.add{min-height:40px;letter-spacing:.07em}
+.services{padding-top:46px}
+.service-card{box-shadow:0 8px 25px rgba(25,35,25,.04);transition:transform .2s,box-shadow .2s}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+footer{margin-top:20px}
+body[data-theme="dark"] .product{box-shadow:0 12px 30px rgba(0,0,0,.16)}
+body[data-theme="dark"] .service-card{box-shadow:0 12px 30px rgba(0,0,0,.15)}
+body[data-theme="dark"] .search svg,body[data-theme="dark"] .bag svg{stroke:#edf1e9}
+@media(max-width:900px){.search{width:175px}.nav{gap:15px}}
+@media(max-width:620px){.search{width:40px}.search svg{width:18px;height:18px}.theme-toggle{min-width:0}.hero-copy{padding:34px 25px}.hero-copy h1{font-size:clamp(42px,12vw,62px)}.service-card{min-height:0}}
+
 </style>
 </head>
 <body>
@@ -100,9 +127,9 @@ body[data-theme="dark"] .announcement span{color:#d0e0c7}
 <a class="logo" href="#">FORM<span>E.</span></a>
 <nav class="links" aria-label="Main navigation"><a href="#shop">Shop all</a><a href="#shop" data-jump="New">New arrivals</a><a href="#services">Services</a><a href="#story">Our approach</a></nav>
 <div class="nav-actions">
-<label class="search" aria-label="Search products"><span>⌕</span><input id="searchInput" type="search" placeholder="Find something..." autocomplete="off"></label>
-<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon">☾</span><span class="theme-label">Dark mode</span></button>
-<button class="round" id="cartButton" aria-label="Shopping bag">♧<span class="cart-count" id="cartCount">0</span></button>
+<label class="search" aria-label="Search products"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="searchInput" type="search" placeholder="Search products..." autocomplete="off"></label>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+<button class="round bag" id="cartButton" aria-label="Shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg><span class="cart-count" id="cartCount">0</span></button>
 </div>
 </div></header>
 <main>
