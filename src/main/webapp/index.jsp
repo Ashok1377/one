@@ -128,6 +128,9 @@ body[data-theme="dark"] .search svg,body[data-theme="dark"] .bag svg{stroke:#edf
 body[data-theme="dark"] .announcement{background:linear-gradient(105deg,#ff613b 0%,#f43b79 52%,#9d45ff 100%);color:#fff}
 @media(max-width:620px){.announcement{gap:5px 9px;padding:15px 12px}.announcement .offer-kicker{flex-basis:100%;font-size:9px}.announcement strong{font-size:39px}.announcement .offer-detail{font-size:12px}.announcement .offer-note{font-size:10px}}
 
+
+.hero-copy .hero-detail{margin-top:-13px;margin-bottom:25px;font-size:11px;letter-spacing:.025em;color:#53664d;opacity:.9}
+body[data-theme="dark"] .hero-copy .hero-detail{color:#d0dfc8}
 </style>
 </head>
 <body>
@@ -144,7 +147,8 @@ body[data-theme="dark"] .announcement{background:linear-gradient(105deg,#ff613b 
 <main>
 <section class="hero wrap">
 <div class="hero-panel">
-<div class="hero-copy"><div class="eyebrow">The everyday edit · 2026</div><h1>Good things.<br><span>Thoughtfully</span> made.</h1><p>Considered essentials for the way you live now. Quietly distinctive pieces, chosen to stay with you.</p><a class="primary" href="#shop">EXPLORE THE COLLECTION ↗</a></div>
+<div class="hero-copy"><div class="eyebrow">The everyday edit · 2026</div><h1>Good things.<br><span>Thoughtfully</span> made.</h1><p>Considered essentials for the way you live now. Quietly distinctive pieces, chosen to stay with you.</p>
+<p class="hero-detail">A fresh edit of useful pieces, made to bring a little more ease to every day.</p><a class="primary" href="#shop">EXPLORE THE COLLECTION ↗</a></div>
 <div class="hero-image" role="img" aria-label="Curated neutral-toned fashion and lifestyle collection"></div>
 <div class="hero-note">Made to be lived in · Made to last</div>
 </div></section>
